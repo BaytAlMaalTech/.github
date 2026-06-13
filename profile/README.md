@@ -8,6 +8,13 @@
 
 ---
 
+![License](https://img.shields.io/badge/License-BSL%201.1-blue.svg)
+![Status](https://img.shields.io/badge/Status-Pre--Launch-orange.svg)
+![Shariah](https://img.shields.io/badge/Shariah-Compliant-009639.svg?logo=islam&logoColor=white)
+![Quantum](https://img.shields.io/badge/Security-Quantum%20Resistant-7B2CBF.svg?logo=shield&logoColor=white)
+![AI](https://img.shields.io/badge/Powered%20by-AGI%20Brain-FF6B35.svg?logo=openai&logoColor=white)
+![Sovereign](https://img.shields.io/badge/Target-Central%20Banks-1D3557.svg?logo=bank&logoColor=white)
+
 ### About Us
 
 **Bayt Al Maal Technology** is a research lab focused on building sovereign, Shariah-based financial infrastructure for the digital era.
