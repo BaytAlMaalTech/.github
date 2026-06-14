@@ -119,6 +119,8 @@ _The future of money is not printed, and not based on Riba. The future is Sharia
 
 ---
 
-**Disclaimer**: Bayt Al Maal Technology is an independent research entity. Our products are designed for Shariah compliance, but final implementation and official certification are subject to regulators + relevant Shariah Boards in each jurisdiction.
+**Disclaimer**: Bayt Al Maal Technology is an independent research entity. Our products are designed for Shariah compliance, but final implementation and official certification are subject to regulators + relevant Shariah Boards in 🙏each jurisdiction.
 
 © 2026 Bayt Al Maal Technology. All rights reserved.
+
+*wassalamualaikum warahmatullahi wabarakatuh..🙏*
